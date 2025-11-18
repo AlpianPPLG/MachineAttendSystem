@@ -1,0 +1,39 @@
+# FaceAttend Pro - Python Dependencies
+# ==================================
+
+# GUI Framework
+PyQt6==6.7.0
+PyQt6-sip==13.6.0
+
+# Image Processing & Computer Vision
+opencv-python==4.8.1.78
+face-recognition==1.3.0
+numpy==1.24.3
+Pillow==10.1.0
+
+# Face Detection & ML
+dlib==19.24.4
+
+# Database
+mysql-connector-python==8.2.0
+PyMySQL==1.1.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Security & Hashing
+bcrypt==4.1.2
+
+# Data Processing
+pandas==2.1.4
+openpyxl==3.1.2
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+
+# Configuration
+pydantic==2.5.3
+
+# Date/Time
+python-dateutil==2.8.2
